@@ -6,8 +6,6 @@
 
 ---
 
-## About me
-
 ## About Me
 
 I'm a junior at San Diego City College, pursuing a Bachelor's degree in Cyber Defense & Analysis and a proud member of the program's third-ever cohort.
