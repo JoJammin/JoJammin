@@ -8,9 +8,8 @@
 
 ## About me
 
-I'm a Cyber-Security major and an incoming junior in San Diego City College's new baccalaureate program for Cyber Defense & Analysis. I'm a proud member of its third ever cohort.
+I'm a Cyber-Security major and a junior in San Diego City College's new baccalaureate program for Cyber Defense & Analysis. I'm a proud member of its third ever cohort. I am pursuing a career in Cybersecurity with particular interests in Networking, Cloud Infrastructure, and compliance. I'm seeking entry level opportunities to gain experience in the field, and working on some hands on projects along the way.
 
-I'm currently building skills for Network Engineering and Security Operations Center analysis, with Cloud Security Engineering on the horizon. My background is unconventional relative to most people in my field, as I finished a B.S. in Public Health at SDSU before pivoting to Cyber-Security. I believe my path to be reflective of my end goal; working as a Healthcare Cybersecurity professional. Given that more and more hospitals are migrating to cloud based infrastructure year by year, I believe I'll best be able to serve them by meeting them at their destination as a skilled Cloud Security Engineer. Given that the modern threat model for the real world involves AI powered vulnerability enumeration and attacks against systems, I'm also deepening making sure to deepen my skill-set in this emerging technology. Ignoring AI is not an option for the field of Cybersecurity, it is important to have a skillset and understanding of the tools working against you, especially when those same tools can serve you just as well.
 
 ### Projects
 ---
@@ -19,6 +18,10 @@ I'm currently building skills for Network Engineering and Security Operations Ce
 Developed a tool intended to serve healthcare clinics in underserved communities. Ingests data from nmap and server logs, provides a risk score and severity rating. Claude API is connected to provide plain-language analysis for non-technical healthcare professionals. 
 
 ---
+### CloudSecOps — Cloud Security & Infrastructure Automation
+CloudSecOps is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
+The project uses a Cowrie SSH honeypot as a security telemetry source, with the broader objective of developing a reproducible, secure, and observable cloud environment through Infrastructure as Code (IaC), containerization, centralized logging, and Python automation.
+This project serves as a practical opportunity to develop technical competencies across DevOps, Site Reliability Engineering (SRE), cloud engineering, and cybersecurity, with an emphasis on understanding the underlying technologies.
 
 
 ### Home network vulnerability assessment `Complete`
@@ -50,9 +53,8 @@ Competed in NCL's Socal Cyber Cup game, a two round competition which involved d
 ---
 
 ## Certifications
-
-- **Cisco CCNA 200-301** — Anticipated 2026
-- **COMPTIA SYO-701 Security +** - Anticipated 2026
+- **COMPTIA N10-009 Network +** - Earned September 2026
+- **COMPTIA SYO-701 Security +** - Earned October 2026
 - **Anthropic Claude 101 & AI Fluency: Framework and Foundations** - June 2026
 - **Certificate of Performance: Desktop Support Technician I** — San Diego City College
 
