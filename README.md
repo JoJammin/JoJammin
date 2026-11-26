@@ -8,7 +8,13 @@
 
 ## About me
 
-I'm a Cyber-Security major and a junior in San Diego City College's new baccalaureate program for Cyber Defense & Analysis. I'm a proud member of its third ever cohort. I am pursuing a career in Cybersecurity with particular interests in Networking, Cloud Infrastructure, and compliance. I'm seeking entry level opportunities to gain experience in the field, and working on some hands on projects along the way.
+## About Me
+
+I'm a junior at San Diego City College, pursuing a Bachelor's degree in Cyber Defense & Analysis and a proud member of the program's third-ever cohort.
+I'm pursuing a career in cybersecurity, with particular interests in networking, security engineering, cloud infrastructure, and governance, risk, and compliance (GRC).
+Outside of my coursework, I'm developing hands-on projects to strengthen my technical skills, explore new technologies, and bridge the gap between academic knowledge and real-world applications. My current projects focus on Linux administration, containerization, infrastructure automation, and cloud security.
+I'm actively seeking internships and entry-level opportunities where I can contribute, learn from experienced professionals, and continue developing as a cybersecurity practitioner.
+This GitHub serves as a portfolio of my technical projects, documentation, and ongoing professional development.
 
 
 ### Projects
