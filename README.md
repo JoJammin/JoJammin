@@ -43,17 +43,6 @@ Student-level security audit for a client using OWASP Top 10 Methodolody. Implem
 ### National Cyber League Socal Cyber Cup `First Place`
 Competed in NCL's Socal Cyber Cup game, a two round competition which involved defending a live linux server environment from automated attacks. I performed administrative security actions(changing default credentials, closing open ports that did not need to be open, disabling root access on the server) and remediated a SQL database vulnerability. Following that, I performed red-team offensive security operations against an identical server to score significant points for our time, which resulted in our team claiming first place at the collegiate level for the competition.
 
-## Skills
-
-| Security tools | Platforms & infra | Development | Concepts |
-|---|---|---|---|
-| Nessus Professional | Linux (Debian/Ubuntu) | Python (introductory) | Vulnerability assessment |
-| Security Onion / ELK | Parrot OS / Kali | Bash (in development) | CVSS scoring |
-| Wireshark | Proxmox VE | Git / GitHub | SIEM & log analysis |
-| OWASP ZAP | Docker | | OWASP Top 10 |
-| Burp Suite | Windows | | IRB data governance |
-| Nmap | AI Prompt Engineering | AI Delegation, Description, Discernment & Dilligence|
-
 ---
 
 ## Certifications
