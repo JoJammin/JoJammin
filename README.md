@@ -22,8 +22,8 @@ This GitHub serves as a portfolio of my technical projects, documentation, and o
 Developed a tool intended to serve healthcare clinics in underserved communities. Ingests data from nmap and server logs, provides a risk score and severity rating. Claude API is connected to provide plain-language analysis for non-technical healthcare professionals. 
 
 ---
-### CloudSecOps — Cloud Security & Infrastructure Automation
-CloudSecOps is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
+### Cloud Security Engineering Project 
+My cloud security engineering project is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
 The project uses a Cowrie SSH honeypot as a security telemetry source, with the broader objective of developing a reproducible, secure, and observable cloud environment through Infrastructure as Code (IaC), containerization, centralized logging, and Python automation.
 This project serves as a practical opportunity to develop technical competencies across DevOps, Site Reliability Engineering (SRE), cloud engineering, and cybersecurity, with an emphasis on understanding the underlying technologies.
 
