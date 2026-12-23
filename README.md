@@ -26,24 +26,6 @@ This GitHub serves as a portfolio of my technical projects, documentation, and o
 
 ### Projects
 ---
-
-### Careshield AI `Complete`
-Developed a tool intended to serve healthcare clinics in underserved communities. Ingests data from nmap and server logs, provides a risk score and severity rating. Claude API is connected to provide plain-language analysis for non-technical healthcare professionals. 
-
----
-### Cloud Security Engineering Project - In Progress
-My cloud security engineering project is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
-The project uses a Cowrie SSH honeypot as a security telemetry source, with the broader objective of developing a reproducible, secure, and observable cloud environment through Infrastructure as Code (IaC), containerization, centralized logging, and Python automation.
-This project serves as a practical opportunity to develop technical competencies across DevOps, Site Reliability Engineering (SRE), cloud engineering, and cybersecurity, with an emphasis on understanding the underlying technologies.
-
-Thus far the Honeypot has been developed in a private docker container to a Microsoft Azure VM, which has been provisioned through Terraform.
-Health check scripts have been added to confirm docker container health. 
-
-### Future Steps
-- Exposing Honeypot to internet
-- Data visualization through Kibana
-- Threat intelligence analysis using a Claude API.
-
 ### Homelab Infrastructure — Ongoing
 
 A self-managed homelab focused on developing practical skills in IT
@@ -66,6 +48,22 @@ automated maintenance workflows.
 
 [View Project Repository](https://github.com/JoJammin/homelab)
 
+---
+### Cloud Security Engineering Project - In Progress
+My cloud security engineering project is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
+The project uses a Cowrie SSH honeypot as a security telemetry source, with the broader objective of developing a reproducible, secure, and observable cloud environment through Infrastructure as Code (IaC), containerization, centralized logging, and Python automation.
+This project serves as a practical opportunity to develop technical competencies across DevOps, Site Reliability Engineering (SRE), cloud engineering, and cybersecurity, with an emphasis on understanding the underlying technologies.
+
+Thus far the Honeypot has been developed in a private docker container to a Microsoft Azure VM, which has been provisioned through Terraform.
+Health check scripts have been added to confirm docker container health. 
+
+### Future Steps
+- Exposing Honeypot to internet
+- Data visualization through Kibana
+- Threat intelligence analysis using a Claude API.
+
+### Careshield AI `Complete`
+Developed a tool intended to serve healthcare clinics in underserved communities. Ingests data from nmap and server logs, provides a risk score and severity rating. Claude API is connected to provide plain-language analysis for non-technical healthcare professionals. 
 
 ### Home network vulnerability assessment `Complete`
 Credentialed scan of my home network using Tenable Nessus Professional and Nmap on Parrot OS. Identified and remediated two findings: SMB signing not required (CVSS 5.3) and remote IP forwarding enabled on the Proxmox hypervisor (CVSS 6.5). Produced a formal vulnerability report and remediation plan. Scored 200/200.
