@@ -14,6 +14,15 @@ Outside of my coursework, I'm developing hands-on projects to strengthen my tech
 I'm actively seeking internships and entry-level opportunities where I can contribute, learn from experienced professionals, and continue developing as a cybersecurity practitioner.
 This GitHub serves as a portfolio of my technical projects, documentation, and ongoing professional development.
 
+---
+
+### Certifications
+- **COMPTIA N10-009 Network +** - Earned September 2026
+- **COMPTIA SYO-701 Security +** - Earned October 2026
+- **Anthropic Claude 101 & AI Fluency: Framework and Foundations** - June 2026
+- **Certificate of Performance: Desktop Support Technician I** — San Diego City College
+
+---
 
 ### Projects
 ---
@@ -22,10 +31,18 @@ This GitHub serves as a portfolio of my technical projects, documentation, and o
 Developed a tool intended to serve healthcare clinics in underserved communities. Ingests data from nmap and server logs, provides a risk score and severity rating. Claude API is connected to provide plain-language analysis for non-technical healthcare professionals. 
 
 ---
-### Cloud Security Engineering Project 
+### Cloud Security Engineering Project - In Progress
 My cloud security engineering project is an ongoing hands-on engineering project focused on the provisioning, deployment, security, monitoring, and automation of cloud-hosted infrastructure.
 The project uses a Cowrie SSH honeypot as a security telemetry source, with the broader objective of developing a reproducible, secure, and observable cloud environment through Infrastructure as Code (IaC), containerization, centralized logging, and Python automation.
 This project serves as a practical opportunity to develop technical competencies across DevOps, Site Reliability Engineering (SRE), cloud engineering, and cybersecurity, with an emphasis on understanding the underlying technologies.
+
+Thus far the Honeypot has been developed in a private docker container to a Microsoft Azure VM, which has been provisioned through Terraform.
+Health check scripts have been added to confirm docker container health. 
+
+### Future Steps
+- Exposing Honeypot to internet
+- Data visualization through Kibana
+- Threat intelligence analysis using a Claude API.
 
 
 ### Home network vulnerability assessment `Complete`
@@ -43,15 +60,7 @@ Student-level security audit for a client using OWASP Top 10 Methodolody. Implem
 ### National Cyber League Socal Cyber Cup `First Place`
 Competed in NCL's Socal Cyber Cup game, a two round competition which involved defending a live linux server environment from automated attacks. I performed administrative security actions(changing default credentials, closing open ports that did not need to be open, disabling root access on the server) and remediated a SQL database vulnerability. Following that, I performed red-team offensive security operations against an identical server to score significant points for our time, which resulted in our team claiming first place at the collegiate level for the competition.
 
----
 
-## Certifications
-- **COMPTIA N10-009 Network +** - Earned September 2026
-- **COMPTIA SYO-701 Security +** - Earned October 2026
-- **Anthropic Claude 101 & AI Fluency: Framework and Foundations** - June 2026
-- **Certificate of Performance: Desktop Support Technician I** — San Diego City College
-
----
 
 ## Connect
 
