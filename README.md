@@ -44,6 +44,28 @@ Health check scripts have been added to confirm docker container health.
 - Data visualization through Kibana
 - Threat intelligence analysis using a Claude API.
 
+### Homelab Infrastructure — Ongoing
+
+A self-managed homelab focused on developing practical skills in IT
+infrastructure, systems administration, networking, and troubleshooting.
+The environment consists of an Ubuntu server, Synology NAS, managed
+networking equipment, Docker containers, and virtual machines.
+
+I maintain technical documentation covering network topology, hardware
+inventory, system configurations, troubleshooting procedures, and
+automated maintenance workflows.
+
+**Key accomplishments:**
+- Documented physical and logical network infrastructure using Mermaid.
+- Deployed and maintained containerized services using Docker.
+- Configured centralized logging using Splunk and Universal Forwarders.
+- Documented technical incidents, root causes, and resolution procedures.
+- Automated weekly system updates and reboots using Bash and cron.
+
+**Technologies:** Linux, Docker, Splunk, Synology DSM, Bash, Git, Networking
+
+[View Project Repository](https://github.com/JoJammin/homelab)
+
 
 ### Home network vulnerability assessment `Complete`
 Credentialed scan of my home network using Tenable Nessus Professional and Nmap on Parrot OS. Identified and remediated two findings: SMB signing not required (CVSS 5.3) and remote IP forwarding enabled on the Proxmox hypervisor (CVSS 6.5). Produced a formal vulnerability report and remediation plan. Scored 200/200.
